@@ -1,0 +1,26 @@
+# Backend environment
+backend/.env
+backend/.env.*
+
+# Frontend environment
+frontend/.env
+frontend/.env.*
+
+# Dependencies
+**/node_modules/
+
+# Build files
+**/dist/
+**/build/
+
+# Logs
+*.log
+logs/
+
+# Local files
+*.local
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
